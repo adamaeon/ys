@@ -1,0 +1,27 @@
+node_modules/
+package-lock.json
+*.log
+npm-debug.log
+*.tgz
+
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local

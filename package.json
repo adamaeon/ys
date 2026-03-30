@@ -1,0 +1,27 @@
+{
+  "name": "@adamaeon/ys",
+  "version": "1.0.0",
+  "description": "ys — a module by adamaeon",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "build": "echo \"Build complete\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamaeon/ys.git"
+  },
+  "keywords": [
+    "ys",
+    "adamaeon"
+  ],
+  "author": "adamaeon",
+  "license": "MPL-2.0",
+  "bugs": {
+    "url": "https://github.com/adamaeon/ys/issues"
+  },
+  "homepage": "https://github.com/adamaeon/ys#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
